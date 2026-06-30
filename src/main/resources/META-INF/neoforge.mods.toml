@@ -1,0 +1,35 @@
+modLoader="javafml" #mandatory
+loaderVersion="${loader_version_range}" #mandatory
+license="${mod_license}"
+
+[[mods]] #mandatory
+modId="ender_goblin" #mandatory
+version="1.0-1.21.1" #mandatory
+displayName="Ender Goblin" #mandatory
+description='''ada'''
+
+
+[[dependencies.ender_goblin]] #optional
+    modId="neoforge" #mandatory
+    type="required" #mandatory
+    versionRange="[21.1.219,)" #mandatory
+    ordering="NONE"
+    side="BOTH"
+[[dependencies.ender_goblin]]
+    modId="minecraft"
+    type="required"
+    versionRange="1.21.1"
+    ordering="NONE"
+    side="BOTH"
+[[dependencies.ender_goblin]]
+    modId = "framework"
+    type = "required"
+    versionRange = "[0.9.4,)"
+    ordering = "NONE"
+    side = "BOTH"
+[[dependencies.ender_goblin]]
+    modId = "goblintraders"
+    type = "required"
+    versionRange = "[1.11.2,)"
+    ordering = "NONE"
+    side = "BOTH"
